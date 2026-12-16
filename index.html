@@ -42,7 +42,7 @@
       <p class="lead">CONNA SUPERVISION тримає проєкт за вас. Він нагадує, коли замовляти матеріали, веде чек-листи по етапах, збирає зауваження для прораба і робить PDF-звіти для замовника.</p>
       <div class="cta">
         <a class="btn" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">Спробувати 30 днів безкоштовно</a>
-        <a class="btn ghost" href="#features">Що вміє бот</a>
+        <a class="btn ghost" href="https://www.youtube.com/watch?v=F27RtdTWVBs" onclick="openVideo();return false;">▶ Дивитися огляд</a>
       </div>
       <p class="note">Без карти і без встановлення. Працює прямо в Telegram, на телефоні й комп'ютері.</p>
       <div class="chips" style="margin-top:22px">
@@ -429,5 +429,7 @@
     <div class="copy">© 2026 CONNA SUPERVISION™. Всі права захищені. ФОП Шихт Ганна Валеріївна, ІПН 3167912004. Оплата через LiqPay.</div>
   </div>
 </footer>
+<div id="vmodal" class="vmodal" onclick="if(event.target===this)closeVideo()"><div class="vbox"><button class="vclose" onclick="closeVideo()" aria-label="Закрити">✕</button><div class="vframe" id="vframe"></div><a class="vyt" href="https://www.youtube.com/watch?v=F27RtdTWVBs" target="_blank" rel="noopener">Відкрити на YouTube</a></div></div>
+<script>function openVideo(){document.getElementById('vframe').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/F27RtdTWVBs?autoplay=1&rel=0" title="Огляд CONNA SUPERVISION" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';document.getElementById('vmodal').classList.add('open')}function closeVideo(){document.getElementById('vmodal').classList.remove('open');document.getElementById('vframe').innerHTML=''}document.addEventListener('keydown',function(e){if(e.key==='Escape')closeVideo()});</script>
 </body>
 </html>

@@ -179,3 +179,6 @@ footer .copy{border-top:1px solid #333;margin-top:36px;padding-top:20px;font-siz
 .doc figure img{display:block;width:100%;height:auto;border-radius:8px}
 .doc figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
 .doc blockquote{border-left:3px solid var(--or);padding-left:18px;margin:18px 0;font-weight:700;color:var(--ink)}
+.vmodal{display:none;position:fixed;inset:0;z-index:100;background:rgba(20,18,16,.82);align-items:center;justify-content:center;padding:20px}.vmodal.open{display:flex}
+.vbox{position:relative;width:min(1000px,100%)}.vframe{position:relative;padding-top:56.25%;background:#000;border-radius:14px;overflow:hidden}.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vclose{position:absolute;top:-44px;right:0;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}.vyt{display:inline-block;margin-top:10px;color:#EDE9E4;font-size:14px}
