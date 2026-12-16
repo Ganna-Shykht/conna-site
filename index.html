@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CONNA SUPERVISION | авторський нагляд у Telegram</title>
+<meta name="claude:search" content="Сайт сервісу авторського нагляду CONNA SUPERVISION у Telegram. Описує можливості бота, ролі учасників, шаблони для інтер'єру й ландшафту, тарифи і контакти. Світлий лендинг з помаранчевими акцентами і макетами екранів бота.">
+<meta name="description" content="Telegram-бот для авторського нагляду. Для дизайнерів інтер'єру та ландшафтних дизайнерів: матеріали, етапи, графік, обхід об'єкта, зауваження прорабу, оплати і PDF-звіти в одному місці. 30 днів безкоштовно.">
+<meta property="og:title" content="CONNA SUPERVISION | авторський нагляд у Telegram">
+<meta property="og:description" content="Матеріали, етапи, графік, зауваження прорабу й оплати в одному Telegram-боті. 30 днів безкоштовно.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bot.conna.space/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23D97757'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="mark">C</span><span>CONNA<small>SUPERVISION</small></span></a>
+    <nav class="menu" id="menu">
+      <a href="#features">Можливості</a>
+      <a href="#roles">Ролі</a>
+      <a href="#landscape">Ландшафт</a>
+      <a href="#price">Ціни</a>
+      <a href="about.html">Про авторку</a>
+      <a href="#faq">Питання</a>
+      <a class="btn sm" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">Спробувати безкоштовно</a>
+    </nav>
+    <button class="burger" aria-label="Меню" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Авторський нагляд у Telegram</span>
+      <h1>Весь об'єкт в одному боті: <span class="hl">матеріали, етапи, графік і оплати</span></h1>
+      <p class="lead">CONNA SUPERVISION тримає проєкт за вас. Він нагадує, коли замовляти матеріали, веде чек-листи по етапах, збирає зауваження для прораба і робить PDF-звіти для замовника.</p>
+      <div class="cta">
+        <a class="btn" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">Спробувати 30 днів безкоштовно</a>
+        <a class="btn ghost" href="#features">Що вміє бот</a>
+      </div>
+      <p class="note">Без карти і без встановлення. Працює прямо в Telegram, на телефоні й комп'ютері.</p>
+      <div class="chips" style="margin-top:22px">
+        <span class="chip">Для <b>дизайнерів інтер'єру</b></span>
+        <span class="chip">Для <b>ландшафтних дизайнерів</b></span>
+        <span class="chip">Для <b>архітекторів</b></span>
+      </div>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="screen">
+        <div class="tg-head"><div class="tg-ava">C</div><div class="tg-name">CONNA Supervision<small>бот</small></div></div>
+        <div class="tg-body">
+          <div class="bubble"><b>🏠 ЖК Лісова Гавань, кв. 47</b><br><br>
+            <b>Зараз у проєкті</b><br>
+            Чек-листи: 64%<div class="bar"><i style="width:64%"></i></div>
+            ⚠️ Проблем: 2 · 💬 Зауважень: 4<br>
+            🛒 Замовити цього тижня: 3<br>
+            ⏰ Прострочено замовлення: 1<br>
+            📅 Найближче: плитка на об'єкті 15.02
+          </div>
+          <div class="kb">
+            <span>✅ Чек-листи</span><span>📦 Матеріали</span>
+            <span>📊 Графік</span><span>💬 Зауваження (4)</span>
+            <span>💰 Бюджет куратора</span><span>👥 Учасники</span>
+            <span class="w">📄 PDF-звіт</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN -->
+<section>
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Знайомо?</span>
+      <h2>Чому авторський нагляд виходить з-під контролю</h2>
+    </div>
+    <div class="pain">
+      <div><h3>Матеріали в різних статусах</h3><p>Частина вже на об'єкті, частина в дорозі, частина ще не погоджена. Без структури це легко загубити.</p></div>
+      <div><h3>Пропущений строк замовлення</h3><p>Плитку треба замовити за місяць, а згадуєш про неї за тиждень. Одне запізнення зсуває весь наступний етап.</p></div>
+      <div><h3>На виїзді щось вислизає</h3><p>Не тому, що не знаєш, а тому, що увага розпорошена між десятками питань.</p></div>
+      <div><h3>Зауваження губляться в чатах</h3><p>Прорабу написали, він прочитав, а через тиждень ніхто не пам'ятає, що саме і чи виправлено.</p></div>
+      <div><h3>Оплати живуть окремо</h3><p>Суми, дати й домовленості розкидані по таблицях, чатах і пам'яті.</p></div>
+      <div><h3>Проєкт на паузі</h3><p>Через кілька місяців складно швидко зрозуміти, що зроблено, що замовлено і на якому етапі об'єкт.</p></div>
+    </div>
+    <p class="quote">Це не питання досвіду. Це відсутність системи.</p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="warm" id="features">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Можливості</span>
+      <h2>Що CONNA бере на себе</h2>
+      <p class="lead">Кожен проєкт має однакову зрозумілу структуру. У будь-який момент видно реальний стан об'єкта: що виконано, що в роботі і що потребує рішення.</p>
+      <p class="note" style="margin-top:10px">Нижче приклади екранів бота на демо-проєкті.</p>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Матеріали</span>
+        <h2>Бот сам нагадає, коли замовляти</h2>
+        <p class="lead">Для кожного матеріалу вказуєте, коли він потрібен на об'єкті, і скільки часу займає поставка. CONNA рахує дату «Замовити до» і нагадує заздалегідь.</p>
+        <ul>
+          <li>Статуси: погоджено, замовлено, в дорозі, на об'єкті</li>
+          <li>Нагадування за 7 днів, у день замовлення і далі, поки не замовите<span class="new">НОВЕ</span></li>
+          <li>Щопонеділка короткий підсумок: що замовити цього тижня<span class="new">НОВЕ</span></li>
+          <li>Посилання, фото, постачальник, ціна і кількість у картці матеріалу</li>
+          <li>Готові шаблони матеріалів для інтер'єру і для ландшафту</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>📦 Матеріали · Оздоблення</h4>
+        <div class="mat"><span>Керамограніт 60×120, ванна</span><span class="st late">замовити до 10.01</span></div>
+        <div class="mat"><span>Плитка декор, фартух кухні</span><span class="st ord">замовлено</span></div>
+        <div class="mat"><span>Ламінат дуб натуральний</span><span class="st wait">в дорозі</span></div>
+        <div class="mat"><span>Фарба стіни, вітальня</span><span class="st ok">на об'єкті</span></div>
+        <div class="mat"><span>Інсталяція + кнопка змиву</span><span class="st ok">на об'єкті</span></div>
+      </div>
+    </div>
+
+    <div class="split rev">
+      <div>
+        <span class="eyebrow">Етапи і чек-листи</span>
+        <h2>Кожен етап має свій чек-лист</h2>
+        <p class="lead">Що перевірити, що зафіксувати і що закрити після виїзду. Пункти, фото, коментарі куратора і статуси зберігаються в проєкті.</p>
+        <ul>
+          <li>Готові шаблони нагляду: інтер'єр (13 етапів) і ландшафт (13 етапів)</li>
+          <li>Власні шаблони і обмін шаблонами між дизайнерами</li>
+          <li>Режим «🚶 Обхід етапу»: бот веде по пунктах на об'єкті, ви тиснете ✅ або ⚠️ і одразу пишете зауваження чи надсилаєте фото<span class="new">НОВЕ</span></li>
+        </ul>
+      </div>
+      <div class="phone" style="margin:0 auto" aria-hidden="true">
+        <div class="screen" style="min-height:470px">
+          <div class="tg-head"><div class="tg-ava">C</div><div class="tg-name">CONNA Supervision<small>бот</small></div></div>
+          <div class="tg-body">
+            <div class="bubble"><b>🚶 Обхід етапу: 6. Оздоблення</b><br>Пункт 3 з 9<br><br><b>Плитка / камінь</b><br>Перевірити рівність площини, ширину шва, підрізку біля сантехніки.</div>
+            <div class="kb"><span>✅ Готово</span><span>⚠️ Проблема</span><span>⏭ Далі</span><span>⏹ Завершити</span></div>
+            <div class="bubble" style="align-self:flex-end;background:#EFFDDE;border-radius:14px 14px 4px 14px">Шов біля ванни ширший за 3 мм, переробити</div>
+            <div class="bubble">💬 Зауваження збережено до пункту «Плитка / камінь».</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Графік</span>
+        <h2>Графік робіт одним натисканням</h2>
+        <p class="lead">Вкажіть дату старту, і CONNA розставить терміни всіх етапів за їхньою тривалістю. Кнопка «📊 Графік» показує діаграму, яка також потрапляє в PDF-звіт.</p>
+        <ul>
+          <li>Тривалість етапів уже закладена в шаблонах<span class="new">НОВЕ</span></li>
+          <li>Терміни можна змінити для будь-якого етапу</li>
+          <li>Видно, що йде за планом, а що відстає</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>📊 Графік · ЖК Лісова Гавань</h4>
+        <div class="gantt">
+          <div class="months"><span></span><span>Лис</span><span>Гру</span><span>Січ</span><span>Лют</span></div>
+          <div class="row"><span>Демонтаж</span><div class="track"><i class="done" style="left:0;width:10%"></i></div></div>
+          <div class="row"><span>Перегородки</span><div class="track"><i class="done" style="left:9%;width:14%"></i></div></div>
+          <div class="row"><span>Електрика</span><div class="track"><i class="done" style="left:20%;width:18%"></i></div></div>
+          <div class="row"><span>Сантехніка</span><div class="track"><i style="left:33%;width:20%"></i></div></div>
+          <div class="row"><span>Стяжка</span><div class="track"><i style="left:50%;width:12%"></i></div></div>
+          <div class="row"><span>Оздоблення</span><div class="track"><i style="left:60%;width:30%"></i></div></div>
+          <div class="row"><span>Меблі</span><div class="track"><i style="left:86%;width:14%"></i></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="split rev">
+      <div>
+        <span class="eyebrow">Зауваження</span>
+        <h2>Зауваження не губляться і доходять до прораба</h2>
+        <p class="lead">Усі зауваження проєкту зібрані на одному екрані «💬 Зауваження». Звідти їх можна віддати прорабу одним PDF.</p>
+        <ul>
+          <li>Зауваження висить, доки пункт не виправлено</li>
+          <li>PDF для прораба зі списком і фото<span class="new">НОВЕ</span></li>
+          <li>Щопонеділка о 9:00 прораб сам отримує список відкритих зауважень по своїх об'єктах<span class="new">НОВЕ</span></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>💬 Зауваження (4)</h4>
+        <div class="mat"><span><b>Оздоблення</b> · Плитка / камінь<br><small style="color:var(--ink2)">Шов біля ванни ширший за 3 мм, переробити</small></span><span class="st late">відкрито</span></div>
+        <div class="mat"><span><b>Електрика</b> · Розетки кухня<br><small style="color:var(--ink2)">Зсунути блок на 5 см вліво за кресленням</small></span><span class="st late">відкрито</span></div>
+        <div class="mat"><span><b>Перегородки</b> · Проріз дверей<br><small style="color:var(--ink2)">Висота 2100 замість 2150</small></span><span class="st ok">виправлено</span></div>
+        <div style="margin-top:16px"><span class="btn sm" style="cursor:default">📄 PDF для прораба</span></div>
+      </div>
+    </div>
+
+    <div class="split">
+      <div>
+        <span class="eyebrow">Оплати і звіти</span>
+        <h2>Ваші оплати за нагляд і звіти для замовника</h2>
+        <p class="lead">У «💰 Бюджеті куратора» фіксуєте кожну оплату з датою і коментарем, а бот рахує, скільки вже сплачено і скільки лишилось.</p>
+        <ul>
+          <li>Історія оплат по кожному проєкту</li>
+          <li>PDF-звіт по чек-листах і по матеріалах у кілька кліків</li>
+          <li>Звіт можна зробити з коментарями куратора або без них</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>💰 Бюджет куратора</h4>
+        <div class="pay">
+          <span class="d">05.11</span><span>Аванс за нагляд</span><span class="s">15 000 ₴</span><span class="c">Готівка, перший місяць</span>
+          <span class="d">05.12</span><span>Нагляд, грудень</span><span class="s">15 000 ₴</span><span class="c">Переказ на карту</span>
+          <span class="d">10.12</span><span>Додатковий виїзд</span><span class="s">2 000 ₴</span><span class="c">Приймання електрики</span>
+        </div>
+        <div class="mat" style="border-top:1px solid var(--line);margin-top:6px"><b>Сплачено 32 000 ₴</b><span class="st wait">лишилось 28 000 ₴</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROLES -->
+<section id="roles">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Ролі</span>
+      <h2>Кожен бачить тільки свою частину</h2>
+      <p class="lead">Ви запрошуєте в проєкт замовника, прораба і менеджера і самі вирішуєте, хто що бачить. Дизайнер більше не єдина точка контролю.</p>
+    </div>
+    <table class="roles">
+      <thead><tr><th>Роль</th><th>Матеріали</th><th>Чек-листи</th><th>Для кого</th></tr></thead>
+      <tbody>
+        <tr><td>Замовник</td><td class="yes">✓</td><td class="no">—</td><td>Бачить, що закуплено і що їде на об'єкт</td></tr>
+        <tr><td>Замовник+</td><td class="yes">✓</td><td class="yes">✓</td><td>Хоче бачити і хід робіт по етапах</td></tr>
+        <tr><td>Прораб</td><td class="no">—</td><td class="yes">✓</td><td>Працює з етапами і зауваженнями</td></tr>
+        <tr><td>Прораб+</td><td class="yes">✓</td><td class="yes">✓</td><td>Ще й відповідає за закупівлю матеріалів</td></tr>
+        <tr><td>Менеджер</td><td class="yes">✓ свої</td><td class="no">—</td><td>Постачальник або менеджер салону, бачить лише свої позиції</td></tr>
+      </tbody>
+    </table>
+    <p class="role-note">На тарифі Team ви також підключаєте дизайнерів своєї команди.</p>
+  </div>
+</section>
+
+<!-- AUDIENCES -->
+<section class="warm" id="landscape">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Для кого</span>
+      <h2>Інтер'єр чи ландшафт: шаблони вже готові</h2>
+      <p class="lead">Логіка нагляду однакова, різняться етапи й матеріали. Тому в CONNA є окремі готові шаблони для кожного напряму.</p>
+    </div>
+    <div class="grid g2">
+      <div class="aud int">
+        <span class="eyebrow">Дизайн інтер'єру</span>
+        <h3>«ДИЗАЙН: нагляд по етапах»</h3>
+        <p>13 етапів від підготовки об'єкта до меблів і декору, з тривалістю кожного етапу.</p>
+        <ul>
+          <li>Перегородки, електрика, сантехніка, стяжка, оздоблення, двері, меблі</li>
+          <li>Шаблон матеріалів: оздоблення, освітлення, сантехніка, меблі, техніка, декор</li>
+          <li>Типові строки поставки вже вказані</li>
+        </ul>
+      </div>
+      <div class="aud land">
+        <span class="eyebrow" style="color:#3f7d49">Ландшафтний дизайн</span>
+        <h3>«ЛАНДШАФТ: нагляд по етапах»</h3>
+        <p>13 етапів від стартового обходу ділянки до газону, посадок і догляду.</p>
+        <ul>
+          <li>Земляні роботи, дренаж, автополив, мощення, МАФ, водойми, освітлення, посадки</li>
+          <li>Шаблон матеріалів: ґрунти, геоматеріали, мощення, бордюри, рослини, газон</li>
+          <li>Приховані роботи (дренаж, полив, кабелі) перевіряються і фотографуються до засипки</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid g3" style="margin-top:20px">
+      <div class="card"><div class="ic">🧭</div><h3>Ведете реальні об'єкти</h3><p>Самі ведете авторський нагляд і працюєте з матеріалами, постачальниками й монтажем.</p></div>
+      <div class="card"><div class="ic">🗂</div><h3>Кілька проєктів одночасно</h3><p>Кожен новий проєкт запускається за однаковою логікою, і ви не плутаєтеся між об'єктами.</p></div>
+      <div class="card"><div class="ic">🧘</div><h3>Втомилися тримати все в голові</h3><p>Особливо цінно, коли досвіду вже достатньо, а проєктів більше, ніж комфортно тримати в голові.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO START -->
+<section>
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Як почати</span>
+      <h2>Запуск займає кілька хвилин</h2>
+    </div>
+    <div class="steps">
+      <div><h3>Відкрийте бота</h3><p>Перейдіть у <a href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">@conna_supervision_bot</a> і натисніть «Старт».</p></div>
+      <div><h3>30 днів безкоштовно</h3><p>Повний доступ одразу, без оплати і без прив'язки карти.</p></div>
+      <div><h3>Створіть проєкт</h3><p>Оберіть готовий шаблон чек-листа і матеріалів, і структура проєкту вже на місці.</p></div>
+      <div><h3>Запросіть учасників</h3><p>Замовник, прораб, менеджер. Кожен отримає свою роль і побачить тільки своє.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="warm" id="price">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Ціни</span>
+      <h2>Прозорий тариф без обмежень на проєкти</h2>
+    </div>
+    <div class="grid g2">
+      <div class="price">
+        <h3>Solo</h3><p style="color:var(--ink2)">Для одного дизайнера</p>
+        <div class="amt">1 200 ₴ <small>/ місяць</small></div>
+        <ul>
+          <li>Необмежена кількість проєктів і клієнтів</li>
+          <li>Усі можливості: матеріали, чек-листи, графік, зауваження, оплати, PDF</li>
+          <li>Замовник, прораб, підрядники й постачальники</li>
+          <li class="x">Без підключення додаткових дизайнерів</li>
+        </ul>
+        <a class="btn ghost" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">Почати з Solo</a>
+      </div>
+      <div class="price best">
+        <span class="tag" style="align-self:flex-start;background:var(--or);color:#fff;border-radius:6px;padding:2px 10px;font-size:12px;font-weight:800;letter-spacing:.08em">ДЛЯ СТУДІЙ</span>
+        <h3 style="margin-top:8px">Team</h3><p style="color:var(--ink2)">Для головного дизайнера та команди</p>
+        <div class="amt">2 400 ₴ <small>/ місяць</small></div>
+        <ul>
+          <li>Усе, що в Solo</li>
+          <li>До 4 додаткових дизайнерів</li>
+          <li>Дизайнери команди переглядають і контролюють проєкти</li>
+        </ul>
+        <a class="btn" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">Почати з Team</a>
+      </div>
+    </div>
+    <div class="trial">
+      <div><h3>Перші 30 днів безкоштовно</h3><p>Спробуйте на реальному об'єкті, а потім вирішіть.</p></div>
+      <a class="btn" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">Відкрити бота</a>
+    </div>
+    <p class="small center">Оплата через LiqPay прямо в боті. Щомісячна підписка з автоматичним продовженням, яку можна скасувати в будь-який момент. Послуга цифрова, тому після надання доступу кошти не повертаються, крім випадків, описаних у <a href="oferta.html">публічній оферті</a>. Оплата означає згоду з її умовами.</p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Відгуки</span>
+      <h2>Що кажуть дизайнерки</h2>
+    </div>
+    <div class="grid g3">
+      <div class="t"><p>«Я перестала тримати проєкт у голові. Навіть коли об'єкт стоїть на паузі, я бачу реальний стан справ і нічого не губиться.»</p><b>Ганна Шихт</b><span>архітекторка та дизайнерка інтер'єру</span></div>
+      <div class="t"><p>«Коли проєктів стало більше, CONNA допомогла зібрати всі матеріали, етапи і рішення в одному місці.»</p><b>Марія Агілова</b><span>архітекторка та дизайнерка інтер'єру</span></div>
+      <div class="t"><p>«Стало простіше контролювати оплату, виїзди і домовленості. Я більше не повертаюсь до чатів, щоб згадати, що вже було погоджено.»</p><b>Ганна Горбунова</b><span>архітекторка та дизайнерка інтер'єру</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTHOR -->
+<section class="warm">
+  <div class="wrap">
+    <div class="author">
+      <div class="ph">ГШ</div>
+      <div>
+        <span class="eyebrow">Хто стоїть за CONNA</span>
+        <h2>Ганна Шихт, архітекторка і авторка системи</h2>
+        <p class="lead">Працюю в архітектурі й дизайні інтер'єру з 2012 року. CONNA з'явилась не як «ідея продукту», а як відповідь на хаос авторського нагляду, з яким я жила роками. Я сама веду в ній кожен свій проєкт.</p>
+        <p style="margin-top:16px"><a href="about.html"><b>Читати історію →</b></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap" style="max-width:860px">
+    <div class="head center">
+      <span class="eyebrow">Питання</span>
+      <h2>Часті запитання</h2>
+    </div>
+    <details><summary>Чи треба щось встановлювати?</summary><p>Ні. CONNA працює всередині Telegram, на телефоні й на комп'ютері. Достатньо відкрити бота і натиснути «Старт».</p></details>
+    <details><summary>Як працює безкоштовний період?</summary><p>Після першого запуску бота ви отримуєте повний доступ на 30 днів. Карту прив'язувати не потрібно. Коли період закінчується, бот запропонує оформити підписку.</p></details>
+    <details><summary>Чи підходить для ландшафтного дизайну?</summary><p>Так. Є окремий шаблон «ЛАНДШАФТ: нагляд по етапах» на 13 етапів і шаблон матеріалів для ландшафту: ґрунти, мощення, автополив, рослини, газон. Їх можна змінити під себе.</p></details>
+    <details><summary>Чи платять замовник і прораб?</summary><p>Ні. Платить лише дизайнер, який веде проєкт. Учасників ви запрошуєте безкоштовно, і вони бачать тільки те, що дозволяє їхня роль.</p></details>
+    <details><summary>Чи можна використовувати свої чек-листи?</summary><p>Так. Можна змінити готовий шаблон або створити власний, а також поділитися шаблоном з колегами.</p></details>
+    <details><summary>Що буде з даними, якщо я призупиню підписку?</summary><p>Підписку можна скасувати в будь-який момент. Якщо виникнуть питання щодо ваших проєктів, напишіть мені в Telegram, і ми розберемось.</p></details>
+    <details><summary>Сумніваюсь, чи підійде під мій процес</summary><p>Напишіть мені напряму в Telegram <a href="https://t.me/gannashykht" target="_blank" rel="noopener">@gannashykht</a>. Можна коротко: «хочу зрозуміти, як це працює». Допоможу розібратись під ваші проєкти.</p></details>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="final">
+      <h2>CONNA не робить нагляд легшим. Вона робить його керованим.</h2>
+      <p>Спробуйте на своєму об'єкті 30 днів безкоштовно.</p>
+      <a class="btn" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">Відкрити @conna_supervision_bot</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="index.html" style="color:#fff"><span class="mark">C</span><span>CONNA<small>SUPERVISION</small></span></a>
+        <p style="margin-top:14px">Система авторського нагляду в Telegram для дизайнерів інтер'єру та ландшафтних дизайнерів.</p>
+      </div>
+      <div>
+        <h5>Контакти</h5>
+        <p>Telegram: <a href="https://t.me/gannashykht" target="_blank" rel="noopener">@gannashykht</a><br>
+        Телефон (Viber / Telegram): <a href="tel:+380674589925">+380 67 458 99 25</a><br>
+        Email: <a href="mailto:connasupervision@gmail.com">connasupervision@gmail.com</a></p>
+      </div>
+      <div>
+        <h5>Документи</h5>
+        <p><a href="oferta.html">Публічна оферта</a><br><a href="privacy.html">Політика конфіденційності</a><br><a href="about.html">Про авторку</a></p>
+      </div>
+    </div>
+    <div class="copy">© 2026 CONNA SUPERVISION™. Всі права захищені. ФОП Шихт Ганна Валеріївна, ІПН 3167912004. Оплата через LiqPay.</div>
+  </div>
+</footer>
+</body>
+</html>
