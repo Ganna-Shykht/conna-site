@@ -119,6 +119,8 @@ h3{font-size:20px;line-height:1.3;font-weight:800;margin-bottom:8px}
 .aud{border-radius:24px;padding:34px;border:1px solid var(--line);background:#fff}
 .aud.land{background:var(--gr-l);border-color:#cfe5d2}
 .aud.int{background:var(--or-l);border-color:#f3d4c7}
+.aud.arch{background:#F1F2F4;border-color:#dde0e5}
+.g3 .aud{padding:28px}.g3 .aud h3{font-size:21px}
 .aud h3{font-size:24px}
 .aud ul{margin:14px 0 0 20px;color:var(--ink2)}
 .aud li{margin:5px 0}
