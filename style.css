@@ -13,7 +13,7 @@ img{max-width:100%;display:block}
 header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.06em;color:var(--ink);text-decoration:none;font-size:15px}
-.logo .mark{width:34px;height:34px;border-radius:10px;background:var(--or);display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;letter-spacing:0}
+.logo .mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;letter-spacing:0}
 .logo small{display:block;font-weight:600;color:var(--muted);letter-spacing:.14em;font-size:10px;margin-top:-3px}
 nav.menu{display:flex;gap:22px;align-items:center}
 nav.menu a{color:var(--ink2);text-decoration:none;font-size:15px;font-weight:600}
