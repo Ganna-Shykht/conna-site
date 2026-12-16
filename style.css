@@ -172,4 +172,8 @@ footer .copy{border-top:1px solid #333;margin-top:36px;padding-top:20px;font-siz
 .doc h2{font-size:21px;margin:34px 0 10px}
 .doc p,.doc li{color:var(--ink2);margin-bottom:8px}
 .doc ul{margin:0 0 12px 22px}
+.doc .diplomas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:14px 0 8px}
+.doc figure{margin:0;background:var(--warm);border:1px solid var(--line);border-radius:14px;padding:10px}
+.doc figure img{display:block;width:100%;height:auto;border-radius:8px}
+.doc figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-align:center}
 .doc blockquote{border-left:3px solid var(--or);padding-left:18px;margin:18px 0;font-weight:700;color:var(--ink)}
