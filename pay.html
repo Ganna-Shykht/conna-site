@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Оплата підписки | CONNA SUPERVISION</title>
+<meta name="claude:search" content="Сайт сервісу авторського нагляду CONNA SUPERVISION у Telegram. Описує можливості бота, ролі учасників, шаблони для інтер'єру, ландшафту й архітектури, тарифи і контакти. Світлий лендинг з помаранчевими акцентами і макетами екранів бота.">
+<meta name="description" content="Оплата підписки CONNA SUPERVISION через LiqPay. Solo 1 000 ₴ на місяць, Team 2 000 ₴ на місяць, автоматичне продовження, яке можна скасувати будь-коли.">
+<meta property="og:title" content="CONNA SUPERVISION | авторський нагляд у Telegram">
+<meta property="og:description" content="Матеріали, етапи, графік, зауваження прорабу й оплати в одному Telegram-боті. 30 днів безкоштовно.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bot.conna.space/pay.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=9">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img class="mark" src="logo.svg" alt="" width="34" height="34"><span>CONNA<small>SUPERVISION</small></span></a>
+    <nav class="menu" id="menu">
+      <a href="index.html#features">Можливості</a>
+      <a href="index.html#roles">Ролі</a>
+      <a href="index.html#audience">Для кого</a>
+      <a href="index.html#price">Ціни</a>
+      <a href="about.html">Про авторку</a>
+      <a href="index.html#faq">Питання</a>
+      <a class="btn sm" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">Спробувати безкоштовно</a>
+    </nav>
+    <button class="burger" aria-label="Меню" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main class="checkout">
+  <h1 id="title">Оплата підписки</h1>
+
+  <div id="step-done" class="co-box" hidden>
+    <h2 id="done-title"></h2>
+    <p id="done-text"></p>
+    <div class="co-row"><a class="btn" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">Відкрити бота</a>
+    <button type="button" class="btn ghost" id="again">Спробувати оплатити ще раз</button></div>
+  </div>
+
+  <div id="step-pay">
+    <fieldset class="co-plans">
+      <legend>Тариф</legend>
+      <label><input type="radio" name="plan" value="solo" checked><span><b>Solo</b><small>Для одного дизайнера</small></span><strong>1 000 ₴<small> / місяць</small></strong></label>
+      <label><input type="radio" name="plan" value="team"><span><b>Team</b><small>Для студії, до 4 додаткових дизайнерів</small></span><strong>2 000 ₴<small> / місяць</small></strong></label>
+    </fieldset>
+
+    <div class="co-box" id="login-box">
+      <h2>Увійдіть через Telegram</h2>
+      <p>Так ми дізнаємось, кому відкрити доступ. Виберіть той Telegram, у якому користуєтесь ботом.</p>
+      <button type="button" class="btn co-tg" id="login" disabled>Увійти через Telegram</button>
+    </div>
+
+    <div class="co-box" id="account" hidden>
+      <p class="co-who"><b id="who"></b> <button type="button" class="linkbtn" id="logout">Інший акаунт</button></p>
+      <p id="state"></p>
+      <div id="buy">
+        <button type="button" class="btn" id="pay"></button>
+        <p class="co-terms">Оплата списуватиметься щомісяця автоматично. Скасувати можна будь-коли в боті: «💳 Підписка» → «Скасувати автопродовження». Натискаючи кнопку, ви погоджуєтесь з <a href="oferta.html" target="_blank">публічною офертою</a> і <a href="privacy.html" target="_blank">політикою конфіденційності</a>.</p>
+      </div>
+      <a class="btn" id="to-bot" href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener" hidden>Відкрити бота</a>
+    </div>
+
+    <p class="co-msg" id="msg" role="alert" hidden></p>
+    <p class="small">Дані картки ви вводите на захищеній сторінці LiqPay, ми їх не бачимо. Оплатити можна і <a href="https://t.me/conna_supervision_bot" target="_blank" rel="noopener">в самому боті</a>: «💳 Підписка».</p>
+  </div>
+  <noscript><p class="co-msg">Для оплати на сайті потрібен JavaScript. Оплатити можна також у боті: «💳 Підписка».</p></noscript>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="index.html" style="color:#fff"><img class="mark" src="logo.svg" alt="" width="34" height="34"><span>CONNA<small>SUPERVISION</small></span></a>
+        <p style="margin-top:14px">Система авторського нагляду в Telegram для дизайнерів інтер'єру, ландшафтних дизайнерів і архітекторів.</p>
+      </div>
+      <div>
+        <h5>Контакти</h5>
+        <p>Telegram: <a href="https://t.me/gannashykht" target="_blank" rel="noopener">@gannashykht</a><br>
+        Телефон (Viber / Telegram): <a href="tel:+380674589925">+380 67 458 99 25</a><br>
+        Email: <a href="mailto:connasupervision@gmail.com">connasupervision@gmail.com</a></p>
+      </div>
+      <div>
+        <h5>Документи</h5>
+        <p><a href="oferta.html">Публічна оферта</a><br><a href="privacy.html">Політика конфіденційності</a><br><a href="about.html">Про авторку</a></p>
+      </div>
+    </div>
+    <div class="pay"><span>Ми приймаємо оплату:</span><img src="img/payments.png" alt="LiqPay, Visa, Mastercard" width="230" height="41"></div>
+    <div class="copy">© 2026 CONNA SUPERVISION™. Всі права захищені. ФОП Шихт Ганна Валеріївна, ІПН 3167912004. Оплата через LiqPay.</div>
+  </div>
+</footer>
+<script src="https://oauth.telegram.org/js/telegram-login.js?6" async></script>
+<script src="pay.js?v=1"></script>
+<script src="site.js?v=1"></script>
+</body>
+</html>
