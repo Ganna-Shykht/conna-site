@@ -13,7 +13,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 
@@ -451,5 +451,6 @@
 </footer>
 <div id="vmodal" class="vmodal" onclick="if(event.target===this)closeVideo()"><div class="vbox"><button class="vclose" onclick="closeVideo()" aria-label="Закрити">✕</button><div class="vframe" id="vframe"></div><a class="vyt" href="https://www.youtube.com/watch?v=F27RtdTWVBs" target="_blank" rel="noopener">Відкрити на YouTube</a></div></div>
 <script>function openVideo(){document.getElementById('vframe').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/F27RtdTWVBs?autoplay=1&rel=0" title="Огляд CONNA SUPERVISION" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';document.getElementById('vmodal').classList.add('open')}function closeVideo(){document.getElementById('vmodal').classList.remove('open');document.getElementById('vframe').innerHTML=''}document.addEventListener('keydown',function(e){if(e.key==='Escape')closeVideo()});</script>
+<script src="site.js?v=1"></script>
 </body>
 </html>
